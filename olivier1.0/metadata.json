@@ -1,0 +1,6 @@
+{
+  "name": "OLIVIER 1.0",
+  "description": "UNITRIX personal AI operating intelligence with real-time duplex voice, multimodal vision, personal memory, and secure two-hour Device Bridge control.",
+  "requestFramePermissions": ["microphone", "camera", "display-capture"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
